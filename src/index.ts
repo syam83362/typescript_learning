@@ -1,4 +1,6 @@
-console.log("hello")
+import {add,mul} from './math'
+import {greeting} from './message'
 
-let age:number = 25;
-console.log(age)
+console.log(add(2,3));
+console.log(mul(2,3));
+console.log(greeting);

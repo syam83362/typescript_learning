@@ -1,0 +1,1 @@
+export const greeting: string = "welcome to the typescript"; 
